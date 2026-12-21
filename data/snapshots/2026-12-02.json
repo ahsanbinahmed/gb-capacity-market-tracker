@@ -1,0 +1,5375 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-12-02",
+  "source": "https://www.neso.energy/data-portal/capacity-market-register/capacity_market_unit_cmu",
+  "source_sha256": "2090fd55bcb5b5d271dfcf5ac9d5bafa4f5421235cebf51fb431a49286791117",
+  "quality": {
+    "records": 18207,
+    "attributes": 78,
+    "distinct_cmus": 13460,
+    "distinct_applications": 17750,
+    "identical_rows": 0,
+    "secondary_records": 1166,
+    "primary_records": 17041,
+    "primary_awards": 8226,
+    "award_entry_no": 35,
+    "award_entry_no_mw": 15.911000000000001,
+    "zero_mw_awards": 53,
+    "duration_mismatches": 5,
+    "unknown_outcomes": 6325,
+    "confirmed_known": 10675,
+    "confirmed_successful": 8191,
+    "success_pct": 76.73067915690866,
+    "positive_mw_success_pct": 76.48711943793911
+  },
+  "metrics": [
+    {
+      "auction": "T-1",
+      "year": 2017,
+      "fuel": "Unknown",
+      "records": 763,
+      "entrants": 507,
+      "known": 507,
+      "successful": 416,
+      "awarded_mw": 54425.65,
+      "pairs": 507,
+      "declared_mw": 68976.078,
+      "derated_mw": 59353.559
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Bio-fuel",
+      "records": 8,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 75.848,
+      "pairs": 4,
+      "declared_mw": 80.0,
+      "derated_mw": 75.848
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Biomass",
+      "records": 2,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 32.984,
+      "pairs": 1,
+      "declared_mw": 37.662,
+      "derated_mw": 32.984
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Coal",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 1,
+      "awarded_mw": 437.812,
+      "pairs": 4,
+      "declared_mw": 3663.252,
+      "derated_mw": 3208.275
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Coal mine methane",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 10.082,
+      "pairs": 2,
+      "declared_mw": 10.634,
+      "derated_mw": 10.082
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "DSR",
+      "records": 149,
+      "entrants": 111,
+      "known": 111,
+      "successful": 39,
+      "awarded_mw": 429.301,
+      "pairs": 111,
+      "declared_mw": 1662.491,
+      "derated_mw": 1411.896
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Diesel",
+      "records": 26,
+      "entrants": 17,
+      "known": 17,
+      "successful": 10,
+      "awarded_mw": 95.256,
+      "pairs": 16,
+      "declared_mw": 149.487,
+      "derated_mw": 139.195
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Gas",
+      "records": 330,
+      "entrants": 210,
+      "known": 209,
+      "successful": 133,
+      "awarded_mw": 4366.853,
+      "pairs": 210,
+      "declared_mw": 5945.354,
+      "derated_mw": 5425.567
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Hydro",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Interconnector",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Storage - Battery",
+      "records": 138,
+      "entrants": 50,
+      "known": 50,
+      "successful": 17,
+      "awarded_mw": 112.451,
+      "pairs": 50,
+      "declared_mw": 873.703,
+      "derated_mw": 280.817
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Storage - Compressed Air",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 2.965,
+      "pairs": 1,
+      "declared_mw": 3.294,
+      "derated_mw": 2.965
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Unknown",
+      "records": 7,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2018,
+      "fuel": "Waste",
+      "records": 12,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 227.32,
+      "pairs": 9,
+      "declared_mw": 257.539,
+      "derated_mw": 227.32
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Bio-fuel",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 75.516,
+      "pairs": 4,
+      "declared_mw": 79.374,
+      "derated_mw": 75.516
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Coal",
+      "records": 9,
+      "entrants": 4,
+      "known": 4,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 4,
+      "declared_mw": 1999.5,
+      "derated_mw": 1730.766
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Coal mine methane",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 7.82,
+      "pairs": 1,
+      "declared_mw": 8.22,
+      "derated_mw": 7.82
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "DSR",
+      "records": 173,
+      "entrants": 128,
+      "known": 128,
+      "successful": 26,
+      "awarded_mw": 195.37,
+      "pairs": 128,
+      "declared_mw": 1785.825,
+      "derated_mw": 1505.25
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Diesel",
+      "records": 8,
+      "entrants": 6,
+      "known": 6,
+      "successful": 2,
+      "awarded_mw": 4.735,
+      "pairs": 5,
+      "declared_mw": 38.617,
+      "derated_mw": 36.131
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Distillate",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 1,
+      "declared_mw": 70.0,
+      "derated_mw": 66.598
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Gas",
+      "records": 272,
+      "entrants": 173,
+      "known": 173,
+      "successful": 76,
+      "awarded_mw": 2029.492,
+      "pairs": 173,
+      "declared_mw": 5026.183,
+      "derated_mw": 4616.953
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Hydro",
+      "records": 6,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Interconnector",
+      "records": 3,
+      "entrants": 3,
+      "known": 3,
+      "successful": 3,
+      "awarded_mw": 1025.0,
+      "pairs": 3,
+      "declared_mw": 2000.0,
+      "derated_mw": 1025.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Storage - Battery",
+      "records": 50,
+      "entrants": 30,
+      "known": 30,
+      "successful": 6,
+      "awarded_mw": 22.557,
+      "pairs": 30,
+      "declared_mw": 576.166,
+      "derated_mw": 135.514
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Storage - Pumped",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 1,
+      "declared_mw": 90.0,
+      "derated_mw": 85.968
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Unknown",
+      "records": 8,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2019,
+      "fuel": "Waste",
+      "records": 18,
+      "entrants": 15,
+      "known": 15,
+      "successful": 11,
+      "awarded_mw": 263.188,
+      "pairs": 15,
+      "declared_mw": 349.726,
+      "derated_mw": 302.827
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "Coal mine methane",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 2,
+      "declared_mw": 6.39,
+      "derated_mw": 6.069
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "DSR",
+      "records": 88,
+      "entrants": 60,
+      "known": 60,
+      "successful": 8,
+      "awarded_mw": 83.992,
+      "pairs": 60,
+      "declared_mw": 764.483,
+      "derated_mw": 658.541
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "Gas",
+      "records": 186,
+      "entrants": 123,
+      "known": 123,
+      "successful": 21,
+      "awarded_mw": 88.088,
+      "pairs": 123,
+      "declared_mw": 1495.297,
+      "derated_mw": 1383.678
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "Hydro",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "Interconnector",
+      "records": 2,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 820.0,
+      "pairs": 1,
+      "declared_mw": 1000.0,
+      "derated_mw": 820.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "Storage - Battery",
+      "records": 12,
+      "entrants": 9,
+      "known": 9,
+      "successful": 2,
+      "awarded_mw": 3.678,
+      "pairs": 9,
+      "declared_mw": 238.214,
+      "derated_mw": 51.811
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "Unknown",
+      "records": 6,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2020,
+      "fuel": "Waste",
+      "records": 5,
+      "entrants": 5,
+      "known": 5,
+      "successful": 2,
+      "awarded_mw": 27.46,
+      "pairs": 5,
+      "declared_mw": 156.457,
+      "derated_mw": 134.257
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Coal",
+      "records": 5,
+      "entrants": 5,
+      "known": 5,
+      "successful": 1,
+      "awarded_mw": 435.179,
+      "pairs": 5,
+      "declared_mw": 2511.283,
+      "derated_mw": 2129.568
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "DSR",
+      "records": 52,
+      "entrants": 40,
+      "known": 40,
+      "successful": 31,
+      "awarded_mw": 239.261,
+      "pairs": 40,
+      "declared_mw": 443.27,
+      "derated_mw": 351.116
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Diesel",
+      "records": 6,
+      "entrants": 5,
+      "known": 5,
+      "successful": 1,
+      "awarded_mw": 6.12,
+      "pairs": 5,
+      "declared_mw": 26.528,
+      "derated_mw": 25.259
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Distillate",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 2,
+      "declared_mw": 40.0,
+      "derated_mw": 38.088
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Gas",
+      "records": 142,
+      "entrants": 117,
+      "known": 117,
+      "successful": 94,
+      "awarded_mw": 985.734,
+      "pairs": 117,
+      "declared_mw": 1230.698,
+      "derated_mw": 1136.936
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Hydro",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 74.966,
+      "pairs": 4,
+      "declared_mw": 82.39,
+      "derated_mw": 74.966
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Interconnector",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 295.0,
+      "pairs": 1,
+      "declared_mw": 500.0,
+      "derated_mw": 295.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Onshore Wind",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 13.577,
+      "pairs": 4,
+      "declared_mw": 169.5,
+      "derated_mw": 13.577
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Solar",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 12.724,
+      "pairs": 2,
+      "declared_mw": 75.0,
+      "derated_mw": 12.724
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Storage - Battery",
+      "records": 29,
+      "entrants": 16,
+      "known": 16,
+      "successful": 16,
+      "awarded_mw": 113.246,
+      "pairs": 16,
+      "declared_mw": 390.835,
+      "derated_mw": 113.246
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Unknown",
+      "records": 10,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2021,
+      "fuel": "Waste",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 74.455,
+      "pairs": 4,
+      "declared_mw": 87.801,
+      "derated_mw": 74.455
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Coal",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 411.129,
+      "pairs": 1,
+      "declared_mw": 513.205,
+      "derated_mw": 411.129
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "DSR",
+      "records": 85,
+      "entrants": 68,
+      "known": 68,
+      "successful": 68,
+      "awarded_mw": 522.951,
+      "pairs": 68,
+      "declared_mw": 739.607,
+      "derated_mw": 580.29
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Diesel",
+      "records": 8,
+      "entrants": 8,
+      "known": 8,
+      "successful": 8,
+      "awarded_mw": 72.768,
+      "pairs": 8,
+      "declared_mw": 76.221,
+      "derated_mw": 72.768
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Gas",
+      "records": 132,
+      "entrants": 95,
+      "known": 95,
+      "successful": 95,
+      "awarded_mw": 3381.767,
+      "pairs": 95,
+      "declared_mw": 3691.277,
+      "derated_mw": 3385.247
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Hydro",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Oil",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 23.437,
+      "pairs": 1,
+      "declared_mw": 24.549,
+      "derated_mw": 23.437
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Onshore Wind",
+      "records": 3,
+      "entrants": 3,
+      "known": 3,
+      "successful": 3,
+      "awarded_mw": 11.649,
+      "pairs": 3,
+      "declared_mw": 149.16,
+      "derated_mw": 11.649
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Solar",
+      "records": 4,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 4.613,
+      "pairs": 1,
+      "declared_mw": 27.0,
+      "derated_mw": 4.613
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Storage - Battery",
+      "records": 71,
+      "entrants": 44,
+      "known": 44,
+      "successful": 44,
+      "awarded_mw": 373.123,
+      "pairs": 44,
+      "declared_mw": 1201.389,
+      "derated_mw": 378.265
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Storage - Pumped",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 85.149,
+      "pairs": 1,
+      "declared_mw": 90.0,
+      "derated_mw": 85.149
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Unknown",
+      "records": 14,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2022,
+      "fuel": "Waste",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 101.016,
+      "pairs": 4,
+      "declared_mw": 114.078,
+      "derated_mw": 101.016
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Biomass",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Coal",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 412.564,
+      "pairs": 1,
+      "declared_mw": 513.139,
+      "derated_mw": 412.564
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "DSR",
+      "records": 106,
+      "entrants": 82,
+      "known": 82,
+      "successful": 67,
+      "awarded_mw": 397.939,
+      "pairs": 82,
+      "declared_mw": 1021.585,
+      "derated_mw": 729.896
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Diesel",
+      "records": 11,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 77.889,
+      "pairs": 9,
+      "declared_mw": 81.832,
+      "derated_mw": 77.889
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Gas",
+      "records": 142,
+      "entrants": 98,
+      "known": 98,
+      "successful": 97,
+      "awarded_mw": 2616.766,
+      "pairs": 98,
+      "declared_mw": 2857.43,
+      "derated_mw": 2628.7
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Hydro",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 25.697,
+      "pairs": 1,
+      "declared_mw": 28.198,
+      "derated_mw": 25.697
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Nuclear",
+      "records": 3,
+      "entrants": 3,
+      "known": 3,
+      "successful": 3,
+      "awarded_mw": 1411.753,
+      "pairs": 3,
+      "declared_mw": 1804.156,
+      "derated_mw": 1411.753
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Offshore Wind",
+      "records": 5,
+      "entrants": 5,
+      "known": 5,
+      "successful": 1,
+      "awarded_mw": 32.052,
+      "pairs": 5,
+      "declared_mw": 716.667,
+      "derated_mw": 81.198
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Oil",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 23.273,
+      "pairs": 1,
+      "declared_mw": 24.452,
+      "derated_mw": 23.273
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Onshore Wind",
+      "records": 10,
+      "entrants": 8,
+      "known": 8,
+      "successful": 8,
+      "awarded_mw": 33.333,
+      "pairs": 8,
+      "declared_mw": 406.5,
+      "derated_mw": 33.333
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Solar",
+      "records": 4,
+      "entrants": 3,
+      "known": 3,
+      "successful": 3,
+      "awarded_mw": 6.578,
+      "pairs": 3,
+      "declared_mw": 53.153,
+      "derated_mw": 6.578
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Storage - Battery",
+      "records": 102,
+      "entrants": 79,
+      "known": 79,
+      "successful": 75,
+      "awarded_mw": 619.084,
+      "pairs": 79,
+      "declared_mw": 2778.423,
+      "derated_mw": 701.218
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Unknown",
+      "records": 9,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2023,
+      "fuel": "Waste",
+      "records": 6,
+      "entrants": 6,
+      "known": 6,
+      "successful": 6,
+      "awarded_mw": 114.828,
+      "pairs": 6,
+      "declared_mw": 129.707,
+      "derated_mw": 114.828
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "DSR",
+      "records": 82,
+      "entrants": 64,
+      "known": 64,
+      "successful": 57,
+      "awarded_mw": 693.845,
+      "pairs": 64,
+      "declared_mw": 1074.769,
+      "derated_mw": 849.286
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Diesel",
+      "records": 7,
+      "entrants": 7,
+      "known": 7,
+      "successful": 7,
+      "awarded_mw": 48.428,
+      "pairs": 7,
+      "declared_mw": 51.326,
+      "derated_mw": 48.428
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Gas",
+      "records": 100,
+      "entrants": 80,
+      "known": 79,
+      "successful": 74,
+      "awarded_mw": 2942.141,
+      "pairs": 80,
+      "declared_mw": 5004.282,
+      "derated_mw": 4593.54
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Hydro",
+      "records": 6,
+      "entrants": 6,
+      "known": 6,
+      "successful": 6,
+      "awarded_mw": 98.918,
+      "pairs": 6,
+      "declared_mw": 108.463,
+      "derated_mw": 98.918
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Nuclear",
+      "records": 6,
+      "entrants": 6,
+      "known": 6,
+      "successful": 6,
+      "awarded_mw": 2767.258,
+      "pairs": 6,
+      "declared_mw": 3547.767,
+      "derated_mw": 2767.258
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Offshore Wind",
+      "records": 3,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 73.869,
+      "pairs": 2,
+      "declared_mw": 641.227,
+      "derated_mw": 73.869
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Oil",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 23.07,
+      "pairs": 1,
+      "declared_mw": 24.452,
+      "derated_mw": 23.07
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Onshore Wind",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 33.356,
+      "pairs": 9,
+      "declared_mw": 397.1,
+      "derated_mw": 33.356
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Solar",
+      "records": 10,
+      "entrants": 8,
+      "known": 8,
+      "successful": 7,
+      "awarded_mw": 10.279,
+      "pairs": 8,
+      "declared_mw": 217.661,
+      "derated_mw": 11.058
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Storage - Battery",
+      "records": 141,
+      "entrants": 108,
+      "known": 108,
+      "successful": 104,
+      "awarded_mw": 654.338,
+      "pairs": 108,
+      "declared_mw": 3909.01,
+      "derated_mw": 712.731
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Storage - Pumped",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 185.375,
+      "pairs": 1,
+      "declared_mw": 196.434,
+      "derated_mw": 185.375
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Unknown",
+      "records": 9,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 10.96,
+      "pairs": 1,
+      "declared_mw": 37.965,
+      "derated_mw": 30.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2024,
+      "fuel": "Waste",
+      "records": 3,
+      "entrants": 3,
+      "known": 3,
+      "successful": 3,
+      "awarded_mw": 59.856,
+      "pairs": 3,
+      "declared_mw": 67.619,
+      "derated_mw": 59.856
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Biomass",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 18.698,
+      "pairs": 1,
+      "declared_mw": 20.0,
+      "derated_mw": 18.698
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "DSR",
+      "records": 172,
+      "entrants": 109,
+      "known": 109,
+      "successful": 58,
+      "awarded_mw": 635.567,
+      "pairs": 109,
+      "declared_mw": 1671.737,
+      "derated_mw": 1338.977
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Diesel",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 6.679,
+      "pairs": 2,
+      "declared_mw": 7.509,
+      "derated_mw": 6.679
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Gas",
+      "records": 82,
+      "entrants": 76,
+      "known": 76,
+      "successful": 62,
+      "awarded_mw": 2373.532,
+      "pairs": 76,
+      "declared_mw": 3129.786,
+      "derated_mw": 2853.484
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Interconnector",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 246.96,
+      "pairs": 1,
+      "declared_mw": 504.0,
+      "derated_mw": 246.96
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Nuclear",
+      "records": 8,
+      "entrants": 8,
+      "known": 8,
+      "successful": 8,
+      "awarded_mw": 3636.208,
+      "pairs": 8,
+      "declared_mw": 4820.0,
+      "derated_mw": 3636.208
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Offshore Wind",
+      "records": 3,
+      "entrants": 3,
+      "known": 3,
+      "successful": 3,
+      "awarded_mw": 116.201,
+      "pairs": 3,
+      "declared_mw": 1214.227,
+      "derated_mw": 116.201
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Onshore Wind",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 46.114,
+      "pairs": 10,
+      "declared_mw": 598.1,
+      "derated_mw": 46.114
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Solar",
+      "records": 24,
+      "entrants": 19,
+      "known": 19,
+      "successful": 19,
+      "awarded_mw": 26.083,
+      "pairs": 19,
+      "declared_mw": 476.816,
+      "derated_mw": 26.083
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Storage - Battery",
+      "records": 124,
+      "entrants": 86,
+      "known": 86,
+      "successful": 78,
+      "awarded_mw": 723.57,
+      "pairs": 86,
+      "declared_mw": 3038.718,
+      "derated_mw": 855.9
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Unknown",
+      "records": 11,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 2.1,
+      "pairs": 1,
+      "declared_mw": 2.629,
+      "derated_mw": 2.1
+    },
+    {
+      "auction": "T-1",
+      "year": 2025,
+      "fuel": "Waste",
+      "records": 7,
+      "entrants": 5,
+      "known": 5,
+      "successful": 5,
+      "awarded_mw": 76.118,
+      "pairs": 5,
+      "declared_mw": 86.408,
+      "derated_mw": 76.118
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Biomass",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 1,
+      "awarded_mw": 18.592,
+      "pairs": 2,
+      "declared_mw": 29.589,
+      "derated_mw": 27.104
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "DSR",
+      "records": 222,
+      "entrants": 101,
+      "known": 101,
+      "successful": 44,
+      "awarded_mw": 638.904,
+      "pairs": 101,
+      "declared_mw": 1529.641,
+      "derated_mw": 1309.067
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Diesel",
+      "records": 3,
+      "entrants": 3,
+      "known": 3,
+      "successful": 1,
+      "awarded_mw": 2.147,
+      "pairs": 3,
+      "declared_mw": 14.028,
+      "derated_mw": 12.855
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Gas",
+      "records": 97,
+      "entrants": 92,
+      "known": 92,
+      "successful": 71,
+      "awarded_mw": 2012.828,
+      "pairs": 92,
+      "declared_mw": 2497.776,
+      "derated_mw": 2275.397
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Hydro",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 15.374,
+      "pairs": 1,
+      "declared_mw": 17.007,
+      "derated_mw": 15.374
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Nuclear",
+      "records": 8,
+      "entrants": 8,
+      "known": 8,
+      "successful": 8,
+      "awarded_mw": 3633.475,
+      "pairs": 8,
+      "declared_mw": 4810.001,
+      "derated_mw": 3633.475
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Offshore Wind",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 57.582,
+      "pairs": 2,
+      "declared_mw": 641.227,
+      "derated_mw": 57.582
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Onshore Wind",
+      "records": 11,
+      "entrants": 9,
+      "known": 9,
+      "successful": 4,
+      "awarded_mw": 24.501,
+      "pairs": 9,
+      "declared_mw": 442.7,
+      "derated_mw": 32.848
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Solar",
+      "records": 16,
+      "entrants": 15,
+      "known": 15,
+      "successful": 11,
+      "awarded_mw": 14.052,
+      "pairs": 15,
+      "declared_mw": 459.348,
+      "derated_mw": 25.998
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Storage - Battery",
+      "records": 115,
+      "entrants": 80,
+      "known": 80,
+      "successful": 51,
+      "awarded_mw": 574.115,
+      "pairs": 80,
+      "declared_mw": 2859.103,
+      "derated_mw": 864.323
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Unknown",
+      "records": 6,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-1",
+      "year": 2026,
+      "fuel": "Waste",
+      "records": 9,
+      "entrants": 7,
+      "known": 7,
+      "successful": 5,
+      "awarded_mw": 110.404,
+      "pairs": 7,
+      "declared_mw": 187.664,
+      "derated_mw": 166.591
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Coal",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 2,
+      "awarded_mw": 880.65,
+      "pairs": 10,
+      "declared_mw": 5330.342,
+      "derated_mw": 4573.969
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Coal mine methane",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 13.916,
+      "pairs": 4,
+      "declared_mw": 14.65,
+      "derated_mw": 13.916
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "DSR",
+      "records": 190,
+      "entrants": 154,
+      "known": 154,
+      "successful": 53,
+      "awarded_mw": 531.629,
+      "pairs": 154,
+      "declared_mw": 2017.922,
+      "derated_mw": 1738.243
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Diesel",
+      "records": 10,
+      "entrants": 7,
+      "known": 7,
+      "successful": 5,
+      "awarded_mw": 317.371,
+      "pairs": 7,
+      "declared_mw": 368.144,
+      "derated_mw": 349.665
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Distillate",
+      "records": 11,
+      "entrants": 11,
+      "known": 11,
+      "successful": 9,
+      "awarded_mw": 319.134,
+      "pairs": 11,
+      "declared_mw": 376.0,
+      "derated_mw": 357.126
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Gas",
+      "records": 550,
+      "entrants": 324,
+      "known": 324,
+      "successful": 197,
+      "awarded_mw": 27241.645,
+      "pairs": 319,
+      "declared_mw": 36392.8,
+      "derated_mw": 32980.624
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Hydro",
+      "records": 36,
+      "entrants": 36,
+      "known": 36,
+      "successful": 36,
+      "awarded_mw": 822.609,
+      "pairs": 36,
+      "declared_mw": 917.576,
+      "derated_mw": 822.609
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Interconnector",
+      "records": 8,
+      "entrants": 8,
+      "known": 8,
+      "successful": 8,
+      "awarded_mw": 5943.0,
+      "pairs": 8,
+      "declared_mw": 8820.0,
+      "derated_mw": 5943.0
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Nuclear",
+      "records": 14,
+      "entrants": 14,
+      "known": 14,
+      "successful": 12,
+      "awarded_mw": 5919.544,
+      "pairs": 14,
+      "declared_mw": 8349.285,
+      "derated_mw": 6781.288
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Onshore Wind",
+      "records": 12,
+      "entrants": 7,
+      "known": 7,
+      "successful": 5,
+      "awarded_mw": 14.398,
+      "pairs": 7,
+      "declared_mw": 304.89,
+      "derated_mw": 25.001
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Solar",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Storage - Battery",
+      "records": 87,
+      "entrants": 38,
+      "known": 38,
+      "successful": 7,
+      "awarded_mw": 30.122,
+      "pairs": 38,
+      "declared_mw": 1364.23,
+      "derated_mw": 463.038
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Storage - Pumped",
+      "records": 14,
+      "entrants": 14,
+      "known": 14,
+      "successful": 13,
+      "awarded_mw": 2434.524,
+      "pairs": 14,
+      "declared_mw": 2650.501,
+      "derated_mw": 2520.096
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Unknown",
+      "records": 10,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-3",
+      "year": 2022,
+      "fuel": "Waste",
+      "records": 29,
+      "entrants": 27,
+      "known": 27,
+      "successful": 25,
+      "awarded_mw": 585.084,
+      "pairs": 27,
+      "declared_mw": 735.362,
+      "derated_mw": 631.016
+    },
+    {
+      "auction": "T-4",
+      "year": 2018,
+      "fuel": "Unknown",
+      "records": 539,
+      "entrants": 398,
+      "known": 397,
+      "successful": 306,
+      "awarded_mw": 49248.11,
+      "pairs": 346,
+      "declared_mw": 53342.625,
+      "derated_mw": 47468.885
+    },
+    {
+      "auction": "T-4",
+      "year": 2019,
+      "fuel": "Unknown",
+      "records": 489,
+      "entrants": 381,
+      "known": 380,
+      "successful": 310,
+      "awarded_mw": 46345.828,
+      "pairs": 375,
+      "declared_mw": 66126.715,
+      "derated_mw": 57255.885
+    },
+    {
+      "auction": "T-4",
+      "year": 2020,
+      "fuel": "Unknown",
+      "records": 1001,
+      "entrants": 627,
+      "known": 627,
+      "successful": 485,
+      "awarded_mw": 52359.004,
+      "pairs": 614,
+      "declared_mw": 78844.98,
+      "derated_mw": 68893.892
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Bio-fuel",
+      "records": 6,
+      "entrants": 4,
+      "known": 4,
+      "successful": 1,
+      "awarded_mw": 18.962,
+      "pairs": 4,
+      "declared_mw": 79.8,
+      "derated_mw": 75.658
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Biomass",
+      "records": 4,
+      "entrants": 3,
+      "known": 3,
+      "successful": 2,
+      "awarded_mw": 60.51,
+      "pairs": 3,
+      "declared_mw": 73.149,
+      "derated_mw": 64.063
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Coal",
+      "records": 20,
+      "entrants": 20,
+      "known": 20,
+      "successful": 5,
+      "awarded_mw": 2564.971,
+      "pairs": 20,
+      "declared_mw": 11721.3,
+      "derated_mw": 10276.573
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "DSR",
+      "records": 231,
+      "entrants": 196,
+      "known": 196,
+      "successful": 107,
+      "awarded_mw": 1128.631,
+      "pairs": 196,
+      "declared_mw": 2955.555,
+      "derated_mw": 2545.06
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Diesel",
+      "records": 24,
+      "entrants": 21,
+      "known": 21,
+      "successful": 10,
+      "awarded_mw": 361.46,
+      "pairs": 17,
+      "declared_mw": 460.011,
+      "derated_mw": 435.523
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Distillate",
+      "records": 8,
+      "entrants": 8,
+      "known": 8,
+      "successful": 6,
+      "awarded_mw": 225.09,
+      "pairs": 8,
+      "declared_mw": 277.41,
+      "derated_mw": 263.014
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Gas",
+      "records": 574,
+      "entrants": 361,
+      "known": 360,
+      "successful": 207,
+      "awarded_mw": 29617.162,
+      "pairs": 347,
+      "declared_mw": 47351.338,
+      "derated_mw": 42844.673
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Hydro",
+      "records": 30,
+      "entrants": 29,
+      "known": 29,
+      "successful": 26,
+      "awarded_mw": 653.572,
+      "pairs": 26,
+      "declared_mw": 743.373,
+      "derated_mw": 653.572
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Interconnector",
+      "records": 7,
+      "entrants": 6,
+      "known": 6,
+      "successful": 6,
+      "awarded_mw": 4558.2,
+      "pairs": 6,
+      "declared_mw": 6920.0,
+      "derated_mw": 4558.2
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Nuclear",
+      "records": 16,
+      "entrants": 16,
+      "known": 16,
+      "successful": 16,
+      "awarded_mw": 7925.577,
+      "pairs": 16,
+      "declared_mw": 9297.956,
+      "derated_mw": 7925.577
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Storage - Battery",
+      "records": 306,
+      "entrants": 111,
+      "known": 109,
+      "successful": 24,
+      "awarded_mw": 149.52,
+      "pairs": 111,
+      "declared_mw": 2607.133,
+      "derated_mw": 1111.111
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Storage - Pumped",
+      "records": 13,
+      "entrants": 11,
+      "known": 11,
+      "successful": 11,
+      "awarded_mw": 2523.527,
+      "pairs": 11,
+      "declared_mw": 2625.667,
+      "derated_mw": 2523.527
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Unknown",
+      "records": 9,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2021,
+      "fuel": "Waste",
+      "records": 36,
+      "entrants": 19,
+      "known": 19,
+      "successful": 19,
+      "awarded_mw": 546.653,
+      "pairs": 19,
+      "declared_mw": 620.997,
+      "derated_mw": 546.909
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Coal",
+      "records": 19,
+      "entrants": 19,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 19,
+      "declared_mw": 11042.895,
+      "derated_mw": 9569.086
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "DSR",
+      "records": 232,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Diesel",
+      "records": 17,
+      "entrants": 11,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 11,
+      "declared_mw": 442.828,
+      "derated_mw": 421.308
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Distillate",
+      "records": 9,
+      "entrants": 9,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 9,
+      "declared_mw": 312.0,
+      "derated_mw": 296.837
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Gas",
+      "records": 618,
+      "entrants": 159,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 159,
+      "declared_mw": 31092.708,
+      "derated_mw": 28071.337
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Hydro",
+      "records": 36,
+      "entrants": 31,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 31,
+      "declared_mw": 837.648,
+      "derated_mw": 754.638
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Interconnector",
+      "records": 8,
+      "entrants": 4,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 4,
+      "declared_mw": 4320.0,
+      "derated_mw": 2217.6
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Nuclear",
+      "records": 14,
+      "entrants": 14,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 14,
+      "declared_mw": 8249.579,
+      "derated_mw": 6946.146
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Storage - Battery",
+      "records": 117,
+      "entrants": 3,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 3,
+      "declared_mw": 34.042,
+      "derated_mw": 6.386
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Storage - Pumped",
+      "records": 13,
+      "entrants": 11,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 11,
+      "declared_mw": 2642.533,
+      "derated_mw": 2524.147
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Unknown",
+      "records": 11,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2022,
+      "fuel": "Waste",
+      "records": 32,
+      "entrants": 20,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 20,
+      "declared_mw": 519.219,
+      "derated_mw": 449.437
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Coal",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 3,
+      "awarded_mw": 1320.975,
+      "pairs": 9,
+      "declared_mw": 4690.537,
+      "derated_mw": 4024.952
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Coal mine methane",
+      "records": 4,
+      "entrants": 4,
+      "known": 4,
+      "successful": 4,
+      "awarded_mw": 13.916,
+      "pairs": 4,
+      "declared_mw": 14.65,
+      "derated_mw": 13.916
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "DSR",
+      "records": 203,
+      "entrants": 150,
+      "known": 150,
+      "successful": 118,
+      "awarded_mw": 1106.065,
+      "pairs": 150,
+      "declared_mw": 1995.859,
+      "derated_mw": 1719.242
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Diesel",
+      "records": 10,
+      "entrants": 7,
+      "known": 7,
+      "successful": 5,
+      "awarded_mw": 317.371,
+      "pairs": 7,
+      "declared_mw": 368.144,
+      "derated_mw": 349.665
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Distillate",
+      "records": 11,
+      "entrants": 11,
+      "known": 11,
+      "successful": 9,
+      "awarded_mw": 319.134,
+      "pairs": 11,
+      "declared_mw": 376.0,
+      "derated_mw": 357.126
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Gas",
+      "records": 570,
+      "entrants": 312,
+      "known": 312,
+      "successful": 249,
+      "awarded_mw": 27297.029,
+      "pairs": 307,
+      "declared_mw": 39357.307,
+      "derated_mw": 35679.05
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Hydro",
+      "records": 35,
+      "entrants": 35,
+      "known": 35,
+      "successful": 35,
+      "awarded_mw": 797.139,
+      "pairs": 35,
+      "declared_mw": 889.166,
+      "derated_mw": 797.139
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Interconnector",
+      "records": 8,
+      "entrants": 8,
+      "known": 8,
+      "successful": 8,
+      "awarded_mw": 5272.2,
+      "pairs": 8,
+      "declared_mw": 8820.0,
+      "derated_mw": 5272.2
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Nuclear",
+      "records": 12,
+      "entrants": 12,
+      "known": 12,
+      "successful": 9,
+      "awarded_mw": 3971.2,
+      "pairs": 12,
+      "declared_mw": 7288.285,
+      "derated_mw": 5919.544
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Onshore Wind",
+      "records": 13,
+      "entrants": 4,
+      "known": 4,
+      "successful": 3,
+      "awarded_mw": 10.535,
+      "pairs": 4,
+      "declared_mw": 376.79,
+      "derated_mw": 27.957
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Solar",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Storage - Battery",
+      "records": 86,
+      "entrants": 30,
+      "known": 30,
+      "successful": 16,
+      "awarded_mw": 115.372,
+      "pairs": 30,
+      "declared_mw": 1055.62,
+      "derated_mw": 323.361
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Storage - Pumped",
+      "records": 16,
+      "entrants": 14,
+      "known": 14,
+      "successful": 14,
+      "awarded_mw": 2520.096,
+      "pairs": 12,
+      "declared_mw": 2470.501,
+      "derated_mw": 2348.952
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Unknown",
+      "records": 13,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2023,
+      "fuel": "Waste",
+      "records": 34,
+      "entrants": 27,
+      "known": 27,
+      "successful": 26,
+      "awarded_mw": 619.737,
+      "pairs": 27,
+      "declared_mw": 770.262,
+      "derated_mw": 660.964
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "DSR",
+      "records": 212,
+      "entrants": 188,
+      "known": 188,
+      "successful": 136,
+      "awarded_mw": 1066.271,
+      "pairs": 188,
+      "declared_mw": 1956.561,
+      "derated_mw": 1549.794
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Diesel",
+      "records": 12,
+      "entrants": 11,
+      "known": 11,
+      "successful": 7,
+      "awarded_mw": 351.048,
+      "pairs": 11,
+      "declared_mw": 388.772,
+      "derated_mw": 370.187
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Distillate",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 318.919,
+      "pairs": 9,
+      "declared_mw": 334.928,
+      "derated_mw": 318.919
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Gas",
+      "records": 448,
+      "entrants": 284,
+      "known": 284,
+      "successful": 222,
+      "awarded_mw": 26430.018,
+      "pairs": 283,
+      "declared_mw": 37688.924,
+      "derated_mw": 34190.608
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Hydro",
+      "records": 36,
+      "entrants": 30,
+      "known": 30,
+      "successful": 30,
+      "awarded_mw": 730.44,
+      "pairs": 30,
+      "declared_mw": 802.768,
+      "derated_mw": 730.44
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Interconnector",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 6874.2,
+      "pairs": 9,
+      "declared_mw": 10320.0,
+      "derated_mw": 6874.2
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Nuclear",
+      "records": 7,
+      "entrants": 7,
+      "known": 7,
+      "successful": 4,
+      "awarded_mw": 2039.197,
+      "pairs": 7,
+      "declared_mw": 4317.51,
+      "derated_mw": 3515.749
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Onshore Wind",
+      "records": 9,
+      "entrants": 6,
+      "known": 6,
+      "successful": 6,
+      "awarded_mw": 27.941,
+      "pairs": 6,
+      "declared_mw": 357.76,
+      "derated_mw": 27.941
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Solar",
+      "records": 7,
+      "entrants": 3,
+      "known": 3,
+      "successful": 2,
+      "awarded_mw": 12.522,
+      "pairs": 3,
+      "declared_mw": 115.0,
+      "derated_mw": 13.458
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Storage - Battery",
+      "records": 106,
+      "entrants": 59,
+      "known": 59,
+      "successful": 32,
+      "awarded_mw": 248.809,
+      "pairs": 59,
+      "declared_mw": 1725.825,
+      "derated_mw": 767.425
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Storage - Pumped",
+      "records": 16,
+      "entrants": 12,
+      "known": 12,
+      "successful": 11,
+      "awarded_mw": 2071.821,
+      "pairs": 12,
+      "declared_mw": 2478.693,
+      "derated_mw": 2345.835
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Unknown",
+      "records": 34,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2024,
+      "fuel": "Waste",
+      "records": 37,
+      "entrants": 25,
+      "known": 25,
+      "successful": 25,
+      "awarded_mw": 629.109,
+      "pairs": 25,
+      "declared_mw": 741.873,
+      "derated_mw": 629.109
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "DSR",
+      "records": 187,
+      "entrants": 146,
+      "known": 146,
+      "successful": 138,
+      "awarded_mw": 992.721,
+      "pairs": 146,
+      "declared_mw": 1427.611,
+      "derated_mw": 1120.021
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Diesel",
+      "records": 11,
+      "entrants": 11,
+      "known": 11,
+      "successful": 11,
+      "awarded_mw": 359.62,
+      "pairs": 11,
+      "declared_mw": 376.685,
+      "derated_mw": 359.62
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Distillate",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 321.091,
+      "pairs": 9,
+      "declared_mw": 336.325,
+      "derated_mw": 321.091
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Gas",
+      "records": 330,
+      "entrants": 238,
+      "known": 238,
+      "successful": 221,
+      "awarded_mw": 27618.136,
+      "pairs": 238,
+      "declared_mw": 36889.72,
+      "derated_mw": 33707.576
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Hydro",
+      "records": 36,
+      "entrants": 36,
+      "known": 36,
+      "successful": 36,
+      "awarded_mw": 842.437,
+      "pairs": 36,
+      "declared_mw": 924.23,
+      "derated_mw": 842.437
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Interconnector",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 6966.2,
+      "pairs": 9,
+      "declared_mw": 10220.0,
+      "derated_mw": 6966.2
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Nuclear",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 989.814,
+      "pairs": 2,
+      "declared_mw": 1230.5,
+      "derated_mw": 989.814
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Onshore Wind",
+      "records": 8,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 9.599,
+      "pairs": 2,
+      "declared_mw": 153.57,
+      "derated_mw": 9.599
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Solar",
+      "records": 24,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Storage - Battery",
+      "records": 263,
+      "entrants": 124,
+      "known": 124,
+      "successful": 106,
+      "awarded_mw": 1081.74,
+      "pairs": 124,
+      "declared_mw": 3975.431,
+      "derated_mw": 1178.624
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Storage - Compressed Air",
+      "records": 1,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Storage - Pumped",
+      "records": 16,
+      "entrants": 14,
+      "known": 14,
+      "successful": 14,
+      "awarded_mw": 2527.607,
+      "pairs": 12,
+      "declared_mw": 2491.604,
+      "derated_mw": 2357.309
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Unknown",
+      "records": 28,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2025,
+      "fuel": "Waste",
+      "records": 27,
+      "entrants": 26,
+      "known": 26,
+      "successful": 26,
+      "awarded_mw": 633.882,
+      "pairs": 26,
+      "declared_mw": 715.843,
+      "derated_mw": 633.882
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Biomass",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "DSR",
+      "records": 124,
+      "entrants": 98,
+      "known": 98,
+      "successful": 90,
+      "awarded_mw": 925.023,
+      "pairs": 98,
+      "declared_mw": 1396.881,
+      "derated_mw": 998.084
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Diesel",
+      "records": 14,
+      "entrants": 11,
+      "known": 11,
+      "successful": 11,
+      "awarded_mw": 357.462,
+      "pairs": 11,
+      "declared_mw": 375.565,
+      "derated_mw": 357.462
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Distillate",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 319.806,
+      "pairs": 9,
+      "declared_mw": 336.0,
+      "derated_mw": 319.806
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Gas",
+      "records": 249,
+      "entrants": 206,
+      "known": 206,
+      "successful": 196,
+      "awarded_mw": 29036.906,
+      "pairs": 206,
+      "declared_mw": 34547.233,
+      "derated_mw": 31674.445
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Hydro",
+      "records": 35,
+      "entrants": 34,
+      "known": 34,
+      "successful": 34,
+      "awarded_mw": 814.197,
+      "pairs": 34,
+      "declared_mw": 893.441,
+      "derated_mw": 814.197
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Interconnector",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 6854.36,
+      "pairs": 10,
+      "declared_mw": 10724.0,
+      "derated_mw": 6854.36
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Nuclear",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 964.04,
+      "pairs": 2,
+      "declared_mw": 1232.0,
+      "derated_mw": 964.04
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Offshore Wind",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 47.559,
+      "pairs": 1,
+      "declared_mw": 573.0,
+      "derated_mw": 47.559
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Onshore Wind",
+      "records": 12,
+      "entrants": 8,
+      "known": 8,
+      "successful": 7,
+      "awarded_mw": 20.733,
+      "pairs": 8,
+      "declared_mw": 316.0,
+      "derated_mw": 21.299
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Solar",
+      "records": 15,
+      "entrants": 6,
+      "known": 6,
+      "successful": 6,
+      "awarded_mw": 8.508,
+      "pairs": 6,
+      "declared_mw": 171.952,
+      "derated_mw": 8.563
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Storage - Battery",
+      "records": 338,
+      "entrants": 169,
+      "known": 169,
+      "successful": 142,
+      "awarded_mw": 1283.007,
+      "pairs": 169,
+      "declared_mw": 6376.663,
+      "derated_mw": 1624.372
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Storage - Pumped",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 1789.916,
+      "pairs": 10,
+      "declared_mw": 1879.175,
+      "derated_mw": 1789.916
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Unknown",
+      "records": 25,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2026,
+      "fuel": "Waste",
+      "records": 27,
+      "entrants": 24,
+      "known": 24,
+      "successful": 24,
+      "awarded_mw": 576.293,
+      "pairs": 24,
+      "declared_mw": 654.953,
+      "derated_mw": 576.293
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Biomass",
+      "records": 6,
+      "entrants": 6,
+      "known": 6,
+      "successful": 1,
+      "awarded_mw": 18.87,
+      "pairs": 5,
+      "declared_mw": 105.792,
+      "derated_mw": 93.647
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "DSR",
+      "records": 127,
+      "entrants": 96,
+      "known": 96,
+      "successful": 92,
+      "awarded_mw": 1089.749,
+      "pairs": 96,
+      "declared_mw": 1439.895,
+      "derated_mw": 1144.67
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Diesel",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 353.086,
+      "pairs": 10,
+      "declared_mw": 374.23,
+      "derated_mw": 353.086
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Distillate",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 316.915,
+      "pairs": 9,
+      "declared_mw": 335.891,
+      "derated_mw": 316.915
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Gas",
+      "records": 234,
+      "entrants": 191,
+      "known": 191,
+      "successful": 185,
+      "awarded_mw": 28684.107,
+      "pairs": 181,
+      "declared_mw": 29859.487,
+      "derated_mw": 27421.655
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Hydro",
+      "records": 59,
+      "entrants": 59,
+      "known": 59,
+      "successful": 59,
+      "awarded_mw": 1049.184,
+      "pairs": 58,
+      "declared_mw": 1133.925,
+      "derated_mw": 1034.136
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Interconnector",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 6589.08,
+      "pairs": 10,
+      "declared_mw": 10592.0,
+      "derated_mw": 6589.08
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Nuclear",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 959.4,
+      "pairs": 2,
+      "declared_mw": 1230.0,
+      "derated_mw": 959.4
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Onshore Wind",
+      "records": 21,
+      "entrants": 14,
+      "known": 14,
+      "successful": 14,
+      "awarded_mw": 41.907,
+      "pairs": 14,
+      "declared_mw": 596.087,
+      "derated_mw": 41.907
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Solar",
+      "records": 26,
+      "entrants": 8,
+      "known": 8,
+      "successful": 7,
+      "awarded_mw": 8.034,
+      "pairs": 8,
+      "declared_mw": 159.857,
+      "derated_mw": 10.151
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Storage - Battery",
+      "records": 265,
+      "entrants": 117,
+      "known": 117,
+      "successful": 112,
+      "awarded_mw": 1016.237,
+      "pairs": 117,
+      "declared_mw": 6156.004,
+      "derated_mw": 1079.218
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Storage - Pumped",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 1874.284,
+      "pairs": 8,
+      "declared_mw": 1746.1,
+      "derated_mw": 1647.796
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Unknown",
+      "records": 42,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 40.005,
+      "pairs": 1,
+      "declared_mw": 50.626,
+      "derated_mw": 40.005
+    },
+    {
+      "auction": "T-4",
+      "year": 2027,
+      "fuel": "Waste",
+      "records": 30,
+      "entrants": 28,
+      "known": 28,
+      "successful": 28,
+      "awarded_mw": 789.598,
+      "pairs": 28,
+      "declared_mw": 891.844,
+      "derated_mw": 789.598
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Bio-fuel",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 1,
+      "declared_mw": 20.0,
+      "derated_mw": 18.698
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "DSR",
+      "records": 256,
+      "entrants": 187,
+      "known": 187,
+      "successful": 170,
+      "awarded_mw": 1767.871,
+      "pairs": 187,
+      "declared_mw": 2445.939,
+      "derated_mw": 1950.576
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Diesel",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 350.629,
+      "pairs": 10,
+      "declared_mw": 375.046,
+      "derated_mw": 350.629
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Distillate",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 310.811,
+      "pairs": 9,
+      "declared_mw": 332.451,
+      "derated_mw": 310.811
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Gas",
+      "records": 238,
+      "entrants": 206,
+      "known": 206,
+      "successful": 189,
+      "awarded_mw": 27269.555,
+      "pairs": 200,
+      "declared_mw": 27303.824,
+      "derated_mw": 24896.962
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Hydro",
+      "records": 83,
+      "entrants": 83,
+      "known": 83,
+      "successful": 83,
+      "awarded_mw": 1264.086,
+      "pairs": 81,
+      "declared_mw": 1340.103,
+      "derated_mw": 1219.496
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Interconnector",
+      "records": 11,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 6833.12,
+      "pairs": 10,
+      "declared_mw": 10712.0,
+      "derated_mw": 6833.12
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Nuclear",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 927.912,
+      "pairs": 2,
+      "declared_mw": 1230.0,
+      "derated_mw": 927.912
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Offshore Wind",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 10.363,
+      "pairs": 2,
+      "declared_mw": 136.0,
+      "derated_mw": 10.363
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Onshore Wind",
+      "records": 33,
+      "entrants": 33,
+      "known": 33,
+      "successful": 33,
+      "awarded_mw": 114.201,
+      "pairs": 33,
+      "declared_mw": 1719.895,
+      "derated_mw": 114.201
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Solar",
+      "records": 25,
+      "entrants": 12,
+      "known": 12,
+      "successful": 12,
+      "awarded_mw": 18.861,
+      "pairs": 12,
+      "declared_mw": 301.76,
+      "derated_mw": 18.861
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Storage - Battery",
+      "records": 286,
+      "entrants": 128,
+      "known": 128,
+      "successful": 111,
+      "awarded_mw": 1782.38,
+      "pairs": 128,
+      "declared_mw": 7095.015,
+      "derated_mw": 1964.665
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Storage - Compressed Air",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 31.272,
+      "pairs": 1,
+      "declared_mw": 49.9,
+      "derated_mw": 31.272
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Storage - Pumped",
+      "records": 8,
+      "entrants": 8,
+      "known": 8,
+      "successful": 8,
+      "awarded_mw": 1623.45,
+      "pairs": 8,
+      "declared_mw": 1745.833,
+      "derated_mw": 1623.45
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Unknown",
+      "records": 31,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2028,
+      "fuel": "Waste",
+      "records": 32,
+      "entrants": 29,
+      "known": 29,
+      "successful": 29,
+      "awarded_mw": 750.562,
+      "pairs": 29,
+      "declared_mw": 852.62,
+      "derated_mw": 750.562
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Biomass",
+      "records": 1,
+      "entrants": 1,
+      "known": 1,
+      "successful": 1,
+      "awarded_mw": 8.512,
+      "pairs": 1,
+      "declared_mw": 9.589,
+      "derated_mw": 8.512
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "DSR",
+      "records": 281,
+      "entrants": 240,
+      "known": 240,
+      "successful": 197,
+      "awarded_mw": 2567.511,
+      "pairs": 240,
+      "declared_mw": 3642.091,
+      "derated_mw": 3115.617
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Diesel",
+      "records": 10,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 348.895,
+      "pairs": 9,
+      "declared_mw": 235.317,
+      "derated_mw": 218.751
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Distillate",
+      "records": 9,
+      "entrants": 9,
+      "known": 9,
+      "successful": 9,
+      "awarded_mw": 309.045,
+      "pairs": 9,
+      "declared_mw": 332.451,
+      "derated_mw": 309.045
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Gas",
+      "records": 214,
+      "entrants": 198,
+      "known": 198,
+      "successful": 175,
+      "awarded_mw": 23476.917,
+      "pairs": 165,
+      "declared_mw": 12689.081,
+      "derated_mw": 11558.977
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Hydro",
+      "records": 89,
+      "entrants": 89,
+      "known": 89,
+      "successful": 89,
+      "awarded_mw": 1220.654,
+      "pairs": 87,
+      "declared_mw": 1305.281,
+      "derated_mw": 1179.974
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Interconnector",
+      "records": 11,
+      "entrants": 11,
+      "known": 11,
+      "successful": 11,
+      "awarded_mw": 7823.56,
+      "pairs": 11,
+      "declared_mw": 12112.0,
+      "derated_mw": 7823.56
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Nuclear",
+      "records": 2,
+      "entrants": 2,
+      "known": 2,
+      "successful": 2,
+      "awarded_mw": 929.142,
+      "pairs": 2,
+      "declared_mw": 1230.0,
+      "derated_mw": 929.142
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Offshore Wind",
+      "records": 3,
+      "entrants": 3,
+      "known": 3,
+      "successful": 3,
+      "awarded_mw": 19.056,
+      "pairs": 3,
+      "declared_mw": 244.0,
+      "derated_mw": 19.056
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Onshore Wind",
+      "records": 42,
+      "entrants": 41,
+      "known": 41,
+      "successful": 41,
+      "awarded_mw": 117.352,
+      "pairs": 41,
+      "declared_mw": 1848.02,
+      "derated_mw": 117.352
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Solar",
+      "records": 19,
+      "entrants": 10,
+      "known": 10,
+      "successful": 10,
+      "awarded_mw": 13.732,
+      "pairs": 10,
+      "declared_mw": 230.401,
+      "derated_mw": 13.732
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Storage - Battery",
+      "records": 434,
+      "entrants": 158,
+      "known": 158,
+      "successful": 109,
+      "awarded_mw": 1224.58,
+      "pairs": 157,
+      "declared_mw": 6333.574,
+      "derated_mw": 2034.433
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Storage - Pumped",
+      "records": 7,
+      "entrants": 7,
+      "known": 7,
+      "successful": 6,
+      "awarded_mw": 1352.468,
+      "pairs": 5,
+      "declared_mw": 1160.64,
+      "derated_mw": 1069.647
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Unknown",
+      "records": 35,
+      "entrants": 0,
+      "known": 0,
+      "successful": 0,
+      "awarded_mw": 0.0,
+      "pairs": 0,
+      "declared_mw": 0.0,
+      "derated_mw": 0.0
+    },
+    {
+      "auction": "T-4",
+      "year": 2029,
+      "fuel": "Waste",
+      "records": 31,
+      "entrants": 30,
+      "known": 30,
+      "successful": 28,
+      "awarded_mw": 697.184,
+      "pairs": 29,
+      "declared_mw": 828.602,
+      "derated_mw": 735.55
+    },
+    {
+      "auction": "TR",
+      "year": 2016,
+      "fuel": "Unknown",
+      "records": 109,
+      "entrants": 78,
+      "known": 78,
+      "successful": 57,
+      "awarded_mw": 802.71,
+      "pairs": 78,
+      "declared_mw": 1337.329,
+      "derated_mw": 1111.721
+    },
+    {
+      "auction": "TR",
+      "year": 2017,
+      "fuel": "Unknown",
+      "records": 47,
+      "entrants": 35,
+      "known": 35,
+      "successful": 32,
+      "awarded_mw": 307.799,
+      "pairs": 35,
+      "declared_mw": 668.55,
+      "derated_mw": 580.836
+    }
+  ],
+  "forward": [
+    {
+      "year": "2016/2017",
+      "fuel": "Unknown",
+      "original_mw": 802.71,
+      "unflagged_mw": 762.168
+    },
+    {
+      "year": "2017/2018",
+      "fuel": "Unknown",
+      "original_mw": 54733.449,
+      "unflagged_mw": 54503.407
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Bio-fuel",
+      "original_mw": 75.848,
+      "unflagged_mw": 75.848
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Biomass",
+      "original_mw": 32.984,
+      "unflagged_mw": 32.984
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Coal",
+      "original_mw": 437.812,
+      "unflagged_mw": 437.812
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Coal mine methane",
+      "original_mw": 10.082,
+      "unflagged_mw": 10.082
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "DSR",
+      "original_mw": 429.301,
+      "unflagged_mw": 345.855
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Diesel",
+      "original_mw": 95.256,
+      "unflagged_mw": 66.951
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Gas",
+      "original_mw": 4366.853,
+      "unflagged_mw": 4305.82
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Storage - Battery",
+      "original_mw": 112.451,
+      "unflagged_mw": 103.933
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 2.965,
+      "unflagged_mw": 2.965
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Unknown",
+      "original_mw": 49248.11,
+      "unflagged_mw": 45930.375
+    },
+    {
+      "year": "2018/2019",
+      "fuel": "Waste",
+      "original_mw": 227.32,
+      "unflagged_mw": 161.555
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Bio-fuel",
+      "original_mw": 75.516,
+      "unflagged_mw": 75.516
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Coal mine methane",
+      "original_mw": 7.82,
+      "unflagged_mw": 7.82
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "DSR",
+      "original_mw": 195.37,
+      "unflagged_mw": 189.47
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Diesel",
+      "original_mw": 4.735,
+      "unflagged_mw": 4.735
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Gas",
+      "original_mw": 2029.492,
+      "unflagged_mw": 2004.018
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Interconnector",
+      "original_mw": 1025.0,
+      "unflagged_mw": 1025.0
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Storage - Battery",
+      "original_mw": 22.557,
+      "unflagged_mw": 22.557
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Unknown",
+      "original_mw": 48784.206,
+      "unflagged_mw": 45261.825
+    },
+    {
+      "year": "2019/2020",
+      "fuel": "Waste",
+      "original_mw": 263.188,
+      "unflagged_mw": 263.188
+    },
+    {
+      "year": "2020/2021",
+      "fuel": "DSR",
+      "original_mw": 83.992,
+      "unflagged_mw": 83.992
+    },
+    {
+      "year": "2020/2021",
+      "fuel": "Gas",
+      "original_mw": 88.088,
+      "unflagged_mw": 82.731
+    },
+    {
+      "year": "2020/2021",
+      "fuel": "Interconnector",
+      "original_mw": 820.0,
+      "unflagged_mw": 820.0
+    },
+    {
+      "year": "2020/2021",
+      "fuel": "Storage - Battery",
+      "original_mw": 3.678,
+      "unflagged_mw": 3.678
+    },
+    {
+      "year": "2020/2021",
+      "fuel": "Unknown",
+      "original_mw": 55777.305,
+      "unflagged_mw": 50622.175
+    },
+    {
+      "year": "2020/2021",
+      "fuel": "Waste",
+      "original_mw": 27.46,
+      "unflagged_mw": 27.46
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Biomass",
+      "original_mw": 60.51,
+      "unflagged_mw": 60.51
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Coal",
+      "original_mw": 3000.15,
+      "unflagged_mw": 3000.15
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "DSR",
+      "original_mw": 1367.892,
+      "unflagged_mw": 889.513
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Diesel",
+      "original_mw": 367.58,
+      "unflagged_mw": 362.839
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Distillate",
+      "original_mw": 225.09,
+      "unflagged_mw": 225.09
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Gas",
+      "original_mw": 30602.896,
+      "unflagged_mw": 26748.066
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Hydro",
+      "original_mw": 728.538,
+      "unflagged_mw": 728.538
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Interconnector",
+      "original_mw": 4853.2,
+      "unflagged_mw": 4853.2
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Nuclear",
+      "original_mw": 7925.577,
+      "unflagged_mw": 6984.582
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Onshore Wind",
+      "original_mw": 13.577,
+      "unflagged_mw": 13.577
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Solar",
+      "original_mw": 12.724,
+      "unflagged_mw": 7.522
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Storage - Battery",
+      "original_mw": 262.766,
+      "unflagged_mw": 119.136
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Storage - Pumped",
+      "original_mw": 2523.527,
+      "unflagged_mw": 2260.186
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2021/2022",
+      "fuel": "Waste",
+      "original_mw": 621.108,
+      "unflagged_mw": 602.278
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Coal",
+      "original_mw": 1291.779,
+      "unflagged_mw": 1291.779
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Coal mine methane",
+      "original_mw": 13.916,
+      "unflagged_mw": 13.916
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "DSR",
+      "original_mw": 1054.58,
+      "unflagged_mw": 980.052
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Diesel",
+      "original_mw": 394.88,
+      "unflagged_mw": 394.88
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Distillate",
+      "original_mw": 319.134,
+      "unflagged_mw": 319.134
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Gas",
+      "original_mw": 31029.268,
+      "unflagged_mw": 29020.581
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Hydro",
+      "original_mw": 822.609,
+      "unflagged_mw": 777.605
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Interconnector",
+      "original_mw": 5943.0,
+      "unflagged_mw": 5943.0
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Nuclear",
+      "original_mw": 5919.544,
+      "unflagged_mw": 5024.234
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Oil",
+      "original_mw": 23.437,
+      "unflagged_mw": 23.437
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Onshore Wind",
+      "original_mw": 26.047,
+      "unflagged_mw": 23.964
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Solar",
+      "original_mw": 4.613,
+      "unflagged_mw": 4.613
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Storage - Battery",
+      "original_mw": 546.565,
+      "unflagged_mw": 381.197
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Storage - Pumped",
+      "original_mw": 2519.673,
+      "unflagged_mw": 2245.652
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2022/2023",
+      "fuel": "Waste",
+      "original_mw": 761.601,
+      "unflagged_mw": 742.771
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Coal",
+      "original_mw": 1733.539,
+      "unflagged_mw": 1733.539
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Coal mine methane",
+      "original_mw": 13.916,
+      "unflagged_mw": 13.916
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "DSR",
+      "original_mw": 1504.004,
+      "unflagged_mw": 793.049
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Diesel",
+      "original_mw": 400.001,
+      "unflagged_mw": 400.001
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Distillate",
+      "original_mw": 319.134,
+      "unflagged_mw": 319.134
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Gas",
+      "original_mw": 30465.688,
+      "unflagged_mw": 29674.547
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Hydro",
+      "original_mw": 822.836,
+      "unflagged_mw": 811.207
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Interconnector",
+      "original_mw": 5272.2,
+      "unflagged_mw": 5272.2
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Nuclear",
+      "original_mw": 5382.953,
+      "unflagged_mw": 4933.565
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Offshore Wind",
+      "original_mw": 32.052,
+      "unflagged_mw": 32.052
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Oil",
+      "original_mw": 23.273,
+      "unflagged_mw": 23.273
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Onshore Wind",
+      "original_mw": 58.266,
+      "unflagged_mw": 48.245
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Solar",
+      "original_mw": 6.578,
+      "unflagged_mw": 6.578
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Storage - Battery",
+      "original_mw": 890.286,
+      "unflagged_mw": 697.428
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Storage - Pumped",
+      "original_mw": 2520.096,
+      "unflagged_mw": 2520.096
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2023/2024",
+      "fuel": "Waste",
+      "original_mw": 846.855,
+      "unflagged_mw": 818.818
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "DSR",
+      "original_mw": 1760.116,
+      "unflagged_mw": 1116.731
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Diesel",
+      "original_mw": 399.476,
+      "unflagged_mw": 399.476
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Distillate",
+      "original_mw": 318.919,
+      "unflagged_mw": 318.919
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Gas",
+      "original_mw": 31376.805,
+      "unflagged_mw": 30405.723
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Hydro",
+      "original_mw": 829.358,
+      "unflagged_mw": 817.6
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Interconnector",
+      "original_mw": 6874.2,
+      "unflagged_mw": 6874.2
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Nuclear",
+      "original_mw": 4806.455,
+      "unflagged_mw": 4806.455
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Offshore Wind",
+      "original_mw": 73.869,
+      "unflagged_mw": 73.869
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Oil",
+      "original_mw": 23.07,
+      "unflagged_mw": 23.07
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Onshore Wind",
+      "original_mw": 86.23,
+      "unflagged_mw": 76.209
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Solar",
+      "original_mw": 22.801,
+      "unflagged_mw": 17.599
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Storage - Battery",
+      "original_mw": 1137.025,
+      "unflagged_mw": 967.579
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Storage - Pumped",
+      "original_mw": 2257.196,
+      "unflagged_mw": 2257.196
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Unknown",
+      "original_mw": 6023.01,
+      "unflagged_mw": 3935.67
+    },
+    {
+      "year": "2024/2025",
+      "fuel": "Waste",
+      "original_mw": 872.697,
+      "unflagged_mw": 817.403
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Biomass",
+      "original_mw": 18.698,
+      "unflagged_mw": 18.698
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "DSR",
+      "original_mw": 1628.288,
+      "unflagged_mw": 1563.389
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Diesel",
+      "original_mw": 366.299,
+      "unflagged_mw": 366.299
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Distillate",
+      "original_mw": 321.091,
+      "unflagged_mw": 321.091
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Gas",
+      "original_mw": 33268.18,
+      "unflagged_mw": 32053.159
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Hydro",
+      "original_mw": 842.437,
+      "unflagged_mw": 830.613
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Interconnector",
+      "original_mw": 7213.16,
+      "unflagged_mw": 7213.16
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Nuclear",
+      "original_mw": 4626.022,
+      "unflagged_mw": 4626.022
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Offshore Wind",
+      "original_mw": 116.201,
+      "unflagged_mw": 116.201
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Onshore Wind",
+      "original_mw": 105.072,
+      "unflagged_mw": 88.265
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Solar",
+      "original_mw": 31.285,
+      "unflagged_mw": 23.252
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Storage - Battery",
+      "original_mw": 2235.886,
+      "unflagged_mw": 2000.331
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Storage - Pumped",
+      "original_mw": 2527.607,
+      "unflagged_mw": 2337.738
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Unknown",
+      "original_mw": 6014.15,
+      "unflagged_mw": 3926.81
+    },
+    {
+      "year": "2025/2026",
+      "fuel": "Waste",
+      "original_mw": 972.596,
+      "unflagged_mw": 917.302
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Biomass",
+      "original_mw": 18.592,
+      "unflagged_mw": 18.592
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "DSR",
+      "original_mw": 1563.927,
+      "unflagged_mw": 1563.927
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Diesel",
+      "original_mw": 359.609,
+      "unflagged_mw": 359.609
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Distillate",
+      "original_mw": 319.806,
+      "unflagged_mw": 319.806
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Gas",
+      "original_mw": 35116.166,
+      "unflagged_mw": 33168.548
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Hydro",
+      "original_mw": 829.571,
+      "unflagged_mw": 829.571
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Interconnector",
+      "original_mw": 6854.36,
+      "unflagged_mw": 6854.36
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Nuclear",
+      "original_mw": 4597.515,
+      "unflagged_mw": 4597.515
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Offshore Wind",
+      "original_mw": 105.141,
+      "unflagged_mw": 105.141
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Onshore Wind",
+      "original_mw": 101.379,
+      "unflagged_mw": 84.572
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Solar",
+      "original_mw": 27.762,
+      "unflagged_mw": 22.56
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Storage - Battery",
+      "original_mw": 3265.698,
+      "unflagged_mw": 3032.042
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Storage - Pumped",
+      "original_mw": 1960.214,
+      "unflagged_mw": 1960.214
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2026/2027",
+      "fuel": "Waste",
+      "original_mw": 982.987,
+      "unflagged_mw": 927.693
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "DSR",
+      "original_mw": 1089.749,
+      "unflagged_mw": 1089.749
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Diesel",
+      "original_mw": 353.086,
+      "unflagged_mw": 353.086
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Distillate",
+      "original_mw": 316.915,
+      "unflagged_mw": 316.915
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Gas",
+      "original_mw": 34841.472,
+      "unflagged_mw": 32122.057
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Hydro",
+      "original_mw": 1049.184,
+      "unflagged_mw": 1049.184
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Interconnector",
+      "original_mw": 6589.08,
+      "unflagged_mw": 6589.08
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Nuclear",
+      "original_mw": 959.4,
+      "unflagged_mw": 959.4
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Onshore Wind",
+      "original_mw": 110.319,
+      "unflagged_mw": 93.512
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Solar",
+      "original_mw": 21.487,
+      "unflagged_mw": 15.523
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Storage - Battery",
+      "original_mw": 3653.335,
+      "unflagged_mw": 3255.219
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Storage - Pumped",
+      "original_mw": 2044.582,
+      "unflagged_mw": 2044.582
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Unknown",
+      "original_mw": 6052.055,
+      "unflagged_mw": 3964.715
+    },
+    {
+      "year": "2027/2028",
+      "fuel": "Waste",
+      "original_mw": 1124.762,
+      "unflagged_mw": 1069.468
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "DSR",
+      "original_mw": 1767.871,
+      "unflagged_mw": 1767.871
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Diesel",
+      "original_mw": 350.629,
+      "unflagged_mw": 350.629
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Distillate",
+      "original_mw": 310.811,
+      "unflagged_mw": 310.811
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Gas",
+      "original_mw": 33860.932,
+      "unflagged_mw": 31873.779
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Hydro",
+      "original_mw": 1264.086,
+      "unflagged_mw": 1264.086
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Interconnector",
+      "original_mw": 6833.12,
+      "unflagged_mw": 6833.12
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Nuclear",
+      "original_mw": 927.912,
+      "unflagged_mw": 927.912
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Offshore Wind",
+      "original_mw": 57.922,
+      "unflagged_mw": 57.922
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Onshore Wind",
+      "original_mw": 182.613,
+      "unflagged_mw": 165.806
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Solar",
+      "original_mw": 40.021,
+      "unflagged_mw": 34.057
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Storage - Battery",
+      "original_mw": 5388.062,
+      "unflagged_mw": 4981.68
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Storage - Pumped",
+      "original_mw": 2020.236,
+      "unflagged_mw": 2020.236
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2028/2029",
+      "fuel": "Waste",
+      "original_mw": 1220.253,
+      "unflagged_mw": 1164.959
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Biomass",
+      "original_mw": 27.382,
+      "unflagged_mw": 27.382
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "DSR",
+      "original_mw": 2625.582,
+      "unflagged_mw": 2625.582
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Diesel",
+      "original_mw": 348.895,
+      "unflagged_mw": 348.895
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Distillate",
+      "original_mw": 309.045,
+      "unflagged_mw": 309.045
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Gas",
+      "original_mw": 31583.978,
+      "unflagged_mw": 29596.825
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Hydro",
+      "original_mw": 1242.494,
+      "unflagged_mw": 1242.494
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Interconnector",
+      "original_mw": 7823.56,
+      "unflagged_mw": 7823.56
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Nuclear",
+      "original_mw": 929.142,
+      "unflagged_mw": 929.142
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Offshore Wind",
+      "original_mw": 66.615,
+      "unflagged_mw": 66.615
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Onshore Wind",
+      "original_mw": 194.755,
+      "unflagged_mw": 177.948
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Solar",
+      "original_mw": 40.65,
+      "unflagged_mw": 34.686
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Storage - Battery",
+      "original_mw": 6552.429,
+      "unflagged_mw": 6146.047
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Storage - Pumped",
+      "original_mw": 1749.254,
+      "unflagged_mw": 1749.254
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2029/2030",
+      "fuel": "Waste",
+      "original_mw": 1305.699,
+      "unflagged_mw": 1250.405
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "DSR",
+      "original_mw": 180.321,
+      "unflagged_mw": 180.321
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Gas",
+      "original_mw": 9671.489,
+      "unflagged_mw": 7684.336
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Onshore Wind",
+      "original_mw": 79.689,
+      "unflagged_mw": 62.882
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Storage - Battery",
+      "original_mw": 6433.665,
+      "unflagged_mw": 6027.283
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2030/2031",
+      "fuel": "Waste",
+      "original_mw": 670.565,
+      "unflagged_mw": 615.271
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "DSR",
+      "original_mw": 180.321,
+      "unflagged_mw": 180.321
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Gas",
+      "original_mw": 9671.489,
+      "unflagged_mw": 7684.336
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Onshore Wind",
+      "original_mw": 79.689,
+      "unflagged_mw": 62.882
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Storage - Battery",
+      "original_mw": 6426.336,
+      "unflagged_mw": 6019.954
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Unknown",
+      "original_mw": 6012.05,
+      "unflagged_mw": 3924.71
+    },
+    {
+      "year": "2031/2032",
+      "fuel": "Waste",
+      "original_mw": 670.565,
+      "unflagged_mw": 615.271
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "DSR",
+      "original_mw": 76.207,
+      "unflagged_mw": 76.207
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Gas",
+      "original_mw": 8103.002,
+      "unflagged_mw": 6115.849
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Onshore Wind",
+      "original_mw": 79.689,
+      "unflagged_mw": 62.882
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Storage - Battery",
+      "original_mw": 6412.745,
+      "unflagged_mw": 6006.363
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Unknown",
+      "original_mw": 5946.361,
+      "unflagged_mw": 3859.021
+    },
+    {
+      "year": "2032/2033",
+      "fuel": "Waste",
+      "original_mw": 670.565,
+      "unflagged_mw": 615.271
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "DSR",
+      "original_mw": 76.207,
+      "unflagged_mw": 76.207
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Gas",
+      "original_mw": 8098.368,
+      "unflagged_mw": 6111.215
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Onshore Wind",
+      "original_mw": 79.689,
+      "unflagged_mw": 62.882
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Storage - Battery",
+      "original_mw": 6402.867,
+      "unflagged_mw": 5998.095
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Unknown",
+      "original_mw": 3546.077,
+      "unflagged_mw": 3137.245
+    },
+    {
+      "year": "2033/2034",
+      "fuel": "Waste",
+      "original_mw": 670.565,
+      "unflagged_mw": 615.271
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "DSR",
+      "original_mw": 76.207,
+      "unflagged_mw": 76.207
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Gas",
+      "original_mw": 8091.173,
+      "unflagged_mw": 6104.02
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Onshore Wind",
+      "original_mw": 79.689,
+      "unflagged_mw": 62.882
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Storage - Battery",
+      "original_mw": 6402.867,
+      "unflagged_mw": 5998.095
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Unknown",
+      "original_mw": 2579.074,
+      "unflagged_mw": 2408.376
+    },
+    {
+      "year": "2034/2035",
+      "fuel": "Waste",
+      "original_mw": 670.565,
+      "unflagged_mw": 615.271
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Bio-fuel",
+      "original_mw": 18.962,
+      "unflagged_mw": 18.962
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "DSR",
+      "original_mw": 59.434,
+      "unflagged_mw": 59.434
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Gas",
+      "original_mw": 8076.81,
+      "unflagged_mw": 6091.521
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Onshore Wind",
+      "original_mw": 79.689,
+      "unflagged_mw": 62.882
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Storage - Battery",
+      "original_mw": 6355.798,
+      "unflagged_mw": 5951.026
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2035/2036",
+      "fuel": "Waste",
+      "original_mw": 670.565,
+      "unflagged_mw": 615.271
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "DSR",
+      "original_mw": 59.434,
+      "unflagged_mw": 59.434
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Gas",
+      "original_mw": 7683.318,
+      "unflagged_mw": 6065.272
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Onshore Wind",
+      "original_mw": 79.689,
+      "unflagged_mw": 62.882
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Storage - Battery",
+      "original_mw": 6214.817,
+      "unflagged_mw": 5912.328
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2036/2037",
+      "fuel": "Waste",
+      "original_mw": 595.064,
+      "unflagged_mw": 558.6
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "DSR",
+      "original_mw": 59.434,
+      "unflagged_mw": 59.434
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Gas",
+      "original_mw": 7543.25,
+      "unflagged_mw": 6006.754
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Onshore Wind",
+      "original_mw": 65.291,
+      "unflagged_mw": 50.567
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Storage - Battery",
+      "original_mw": 6202.307,
+      "unflagged_mw": 5905.211
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2037/2038",
+      "fuel": "Waste",
+      "original_mw": 558.275,
+      "unflagged_mw": 521.811
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "DSR",
+      "original_mw": 58.434,
+      "unflagged_mw": 58.434
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Gas",
+      "original_mw": 6084.876,
+      "unflagged_mw": 4828.503
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Onshore Wind",
+      "original_mw": 54.756,
+      "unflagged_mw": 47.97
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Solar",
+      "original_mw": 28.155,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Storage - Battery",
+      "original_mw": 6121.916,
+      "unflagged_mw": 5834.014
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2038/2039",
+      "fuel": "Waste",
+      "original_mw": 494.233,
+      "unflagged_mw": 457.769
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "DSR",
+      "original_mw": 58.434,
+      "unflagged_mw": 58.434
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Gas",
+      "original_mw": 4816.095,
+      "unflagged_mw": 3756.173
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Onshore Wind",
+      "original_mw": 30.33,
+      "unflagged_mw": 23.544
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Solar",
+      "original_mw": 22.953,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Storage - Battery",
+      "original_mw": 5939.561,
+      "unflagged_mw": 5654.879
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Storage - Pumped",
+      "original_mw": 396.786,
+      "unflagged_mw": 396.786
+    },
+    {
+      "year": "2039/2040",
+      "fuel": "Waste",
+      "original_mw": 415.369,
+      "unflagged_mw": 415.369
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "DSR",
+      "original_mw": 58.434,
+      "unflagged_mw": 58.434
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Gas",
+      "original_mw": 4033.858,
+      "unflagged_mw": 3203.876
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Offshore Wind",
+      "original_mw": 47.559,
+      "unflagged_mw": 47.559
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Onshore Wind",
+      "original_mw": 23.544,
+      "unflagged_mw": 23.544
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Solar",
+      "original_mw": 22.953,
+      "unflagged_mw": 22.191
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Storage - Battery",
+      "original_mw": 4987.872,
+      "unflagged_mw": 4750.844
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Storage - Pumped",
+      "original_mw": 226.488,
+      "unflagged_mw": 226.488
+    },
+    {
+      "year": "2040/2041",
+      "fuel": "Waste",
+      "original_mw": 381.675,
+      "unflagged_mw": 381.675
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Biomass",
+      "original_mw": 18.87,
+      "unflagged_mw": 18.87
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "DSR",
+      "original_mw": 58.434,
+      "unflagged_mw": 58.434
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Gas",
+      "original_mw": 1942.925,
+      "unflagged_mw": 1900.467
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Onshore Wind",
+      "original_mw": 11.277,
+      "unflagged_mw": 11.277
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Solar",
+      "original_mw": 14.702,
+      "unflagged_mw": 13.94
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Storage - Battery",
+      "original_mw": 3754.697,
+      "unflagged_mw": 3572.589
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Storage - Pumped",
+      "original_mw": 226.488,
+      "unflagged_mw": 226.488
+    },
+    {
+      "year": "2041/2042",
+      "fuel": "Waste",
+      "original_mw": 342.801,
+      "unflagged_mw": 342.801
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "DSR",
+      "original_mw": 58.434,
+      "unflagged_mw": 58.434
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "Gas",
+      "original_mw": 1511.203,
+      "unflagged_mw": 1511.203
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "Hydro",
+      "original_mw": 21.84,
+      "unflagged_mw": 21.84
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "Onshore Wind",
+      "original_mw": 11.277,
+      "unflagged_mw": 11.277
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "Solar",
+      "original_mw": 6.995,
+      "unflagged_mw": 6.995
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "Storage - Battery",
+      "original_mw": 2759.802,
+      "unflagged_mw": 2745.05
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "Storage - Compressed Air",
+      "original_mw": 31.272,
+      "unflagged_mw": 31.272
+    },
+    {
+      "year": "2042/2043",
+      "fuel": "Waste",
+      "original_mw": 200.874,
+      "unflagged_mw": 200.874
+    },
+    {
+      "year": "2043/2044",
+      "fuel": "DSR",
+      "original_mw": 17.136,
+      "unflagged_mw": 17.136
+    },
+    {
+      "year": "2043/2044",
+      "fuel": "Onshore Wind",
+      "original_mw": 2.286,
+      "unflagged_mw": 2.286
+    },
+    {
+      "year": "2043/2044",
+      "fuel": "Solar",
+      "original_mw": 1.237,
+      "unflagged_mw": 1.237
+    },
+    {
+      "year": "2043/2044",
+      "fuel": "Storage - Battery",
+      "original_mw": 1084.256,
+      "unflagged_mw": 1084.256
+    },
+    {
+      "year": "2043/2044",
+      "fuel": "Waste",
+      "original_mw": 62.05,
+      "unflagged_mw": 62.05
+    }
+  ]
+}
