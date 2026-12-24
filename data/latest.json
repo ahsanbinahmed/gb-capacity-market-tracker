@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-16",
+  "snapshot": "2026-12-23",
   "source": "https://www.neso.energy/data-portal/capacity-market-register/capacity_market_unit_cmu",
-  "source_sha256": "bec907195db4fd0d44be4857596cb506e58ee13552318e181cc21f7a648ce5a9",
+  "source_sha256": "e2cad7d45e2012f5068e799754bad54e17e1d3f7a347a2d0968ef4dfd9a709a3",
   "quality": {
     "records": 18209,
     "attributes": 78,
@@ -1344,7 +1344,7 @@
       "entrants": 92,
       "known": 92,
       "successful": 72,
-      "awarded_mw": 2012.828,
+      "awarded_mw": 2095.562,
       "pairs": 92,
       "declared_mw": 2497.776,
       "derated_mw": 2275.397
@@ -4061,7 +4061,7 @@
       "year": "2026/2027",
       "fuel": "DSR",
       "original_mw": 1563.927,
-      "unflagged_mw": 1563.927
+      "unflagged_mw": 1463.927
     },
     {
       "year": "2026/2027",
@@ -4078,8 +4078,8 @@
     {
       "year": "2026/2027",
       "fuel": "Gas",
-      "original_mw": 35116.166,
-      "unflagged_mw": 33168.548
+      "original_mw": 35198.9,
+      "unflagged_mw": 33251.282
     },
     {
       "year": "2026/2027",
@@ -4121,7 +4121,7 @@
       "year": "2026/2027",
       "fuel": "Storage - Battery",
       "original_mw": 3265.693,
-      "unflagged_mw": 3032.037
+      "unflagged_mw": 3024.907
     },
     {
       "year": "2026/2027",
@@ -5373,10 +5373,10 @@
     }
   ],
   "comparison": {
-    "previous_snapshot": "2026-12-02",
-    "records_change": 2,
-    "primary_awards_change": 1,
-    "original_awards_mw_change": -0.005,
-    "success_pp_change": 0.009368
+    "previous_snapshot": "2026-12-16",
+    "records_change": 0,
+    "primary_awards_change": 0,
+    "original_awards_mw_change": 82.734,
+    "success_pp_change": 0.0
   }
 }
